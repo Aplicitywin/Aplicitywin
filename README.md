@@ -1,176 +1,160 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Aplicity — 2026 届 · 后端开发（AI 方向）· 杭州" width="100%">
-</picture>
+<h1 align="center">Aplicity</h1>
 
 <p align="center">
-  <a href="https://www.193853.xyz"><img src="https://img.shields.io/badge/主页-www.193853.xyz-B23A24?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="mailto:1634594707@qq.com"><img src="https://img.shields.io/badge/邮箱-1634594707%40qq.com-706963?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
-  <a href="https://www.193853.xyz/feed.xml"><img src="https://img.shields.io/badge/博客-RSS_订阅-706963?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"></a>
-  <img src="https://komarev.com/ghpvc/?username=Aplicitywin&style=for-the-badge&color=B23A24&label=PROFILE+VIEWS" alt="Profile views">
+  <img src="https://img.shields.io/badge/温州大学-人工智能-706963?style=flat-square&labelColor=1F1C1A" alt="温州大学 · 人工智能">
+  <img src="https://img.shields.io/badge/方向-后端开发（AI%20方向）-B23A24?style=flat-square&labelColor=1F1C1A" alt="后端开发（AI 方向）">
+  <img src="https://img.shields.io/badge/2026%20届-杭州-706963?style=flat-square&labelColor=1F1C1A" alt="2026 届 · 杭州">
 </p>
 
-## 关于 · About
+<p align="center">
+  <a href="https://www.193853.xyz"><img src="https://img.shields.io/badge/主页-www.193853.xyz-B23A24?style=flat-square&logo=googlechrome&logoColor=white&labelColor=1F1C1A" alt="主页"></a>
+  <a href="https://www.193853.xyz/blogs"><img src="https://img.shields.io/badge/博客-技术博客-706963?style=flat-square&logo=rss&logoColor=white&labelColor=1F1C1A" alt="技术博客"></a>
+  <a href="mailto:1634594707@qq.com"><img src="https://img.shields.io/badge/邮箱-1634594707@qq.com-706963?style=flat-square&logo=gmail&logoColor=white&labelColor=1F1C1A" alt="邮箱"></a>
+</p>
 
-温州大学人工智能专业 2026 届本科生，求职方向后端开发（AI 方向），期望城市杭州。
+---
+
+## 关于
+
+温州大学人工智能专业 2026 届，求职后端开发（AI 方向），期望城市杭州。
 
 写 Go / Python / Java 服务端，也写 Agent 运行时。判断一个系统是否可信只看三条：**结论能复现、失败能归因、改动能回滚**。
 
-- **实习** · 温州大学大数据与信息技术研究院（2025.07 — 2025.09）：用 Outbox 把 PostgreSQL 业务库与 Neo4j 图谱库做成最终一致；检索走「实体抽取 → 参数化 Cypher → 证据注入 → 受控生成」，图谱查询 P99 &lt; 100ms，热点命中率 &gt; 85%。
-- **项目** · 独立交付 AlphaDesk、DispatchFlow、QuantHub、investment-steward，把失败路径、配额、幂等与回滚当成需求的一部分先写进设计。
-- **写作** · 21 篇长文，覆盖后端 / AI 工程 / 量化金融，见[技术博客](https://www.193853.xyz/blogs)。
+在温州大学大数据与信息技术研究院实习期间，用 Outbox 把 PostgreSQL 业务库与 Neo4j 图谱库做成最终一致，打通「实体抽取 → 参数化 Cypher → 证据注入 → 受控生成」的 RAG 主链路。独立交付过 AlphaDesk、DispatchFlow、QuantHub、investment-steward 等系统，把失败路径、配额、幂等与回滚当成需求的一部分先写进设计。
 
----
+## 技术栈
 
-<h2 align="center">GitHub 数据 · Stats</h2>
+**语言**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,python,java,ts" alt="Go, Python, Java, TypeScript">
+</p>
+
+`Go` · `Python` · `Java` · `TypeScript`
+
+**框架与数据**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,redis,rabbitmq,react,nextjs,vue,electron" alt="Spring, FastAPI, PostgreSQL, MySQL, Redis, RabbitMQ, React, Next.js, Vue, Electron">
+</p>
+
+`Spring Boot` · `FastAPI` · `Next.js` · `Vue 3` · `Electron` · `PostgreSQL` · `MySQL` · `Redis` · `Neo4j` · `RabbitMQ`
+
+**工具**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,linux,git,github" alt="Docker, Linux, Git, GitHub">
+</p>
+
+`Docker` · `Linux` · `Git` · `GitHub`
+
+**工程方向**
+
+`RAG 检索与证据注入` · `Agent 任务编排` · `MCP 工具运行时` · `Outbox 最终一致` · `幂等与重试` · `P50 / P95 可观测`
+
+## 精选项目
+
+<details>
+<summary><strong>QuantHub · 多市场量化研究平台</strong>（Python · FastAPI · SQLAlchemy）</summary>
+
+本地优先的多市场量化研究与模拟交易工作台，覆盖行情接入、因子发现、统计验证、策略实验与模拟成交。
+
+- 用 AST 白名单因子 DSL 约束 AI 生成的因子，非法表达式进不来
+- Purged Walk-Forward + Newey-West HAC + Benjamini-Hochberg 做稳健统计验证
+- 不可变实验账本 + FIFO 模拟账本，实盘执行默认关闭
+
+[查看仓库](https://github.com/Aplicitywin/QuantHub)
+
+</details>
+
+<details>
+<summary><strong>DispatchFlow · 园区无人车 FMS 调度中台</strong>（Java 21 · Spring Boot 3.3 · Vue 3）</summary>
+
+面向园区物流的无人车调度系统，覆盖下单 → 派车 → 执行 → 充电 / 换电 → 异常闭环。
+
+- 硬约束过滤后用 Dijkstra / 加权 A* 校验全链路可达性，多车冲突用 Redis 时空预约消解
+- XGBoost 分位数回归预测补能需求，预测过期即回退闲桩策略
+- 100 台车 / 500 单 / 1000 节点压测：端到端 P50 13ms、P95 277ms
+
+[查看仓库](https://github.com/Aplicitywin/DispatchFlow)
+
+</details>
+
+<details>
+<summary><strong>investment-steward · 本地优先的投研与持仓决策桌面应用</strong>（Python · FastAPI · Electron）</summary>
+
+面向 A 股 / ETF 的个人投研与持仓决策助手，AI 只出假设，能否进入定稿由确定性程序裁决。
+
+- 引用须真实并绑定日期与验证点，证据「粒度不足」即告警
+- 自建量化实验框架：留痕参数版本 / 数据快照 / 训练验证区间，支持 Walk-forward 与前视偏差检测
+- 桌面端全量测试通过，配套 73 项验收证据
+
+[查看仓库](https://github.com/Aplicitywin/investment-steward)
+
+</details>
+
+<details>
+<summary><strong>AlphaDesk · 自托管 Alpha 研究工作台</strong>（Go · Next.js · PostgreSQL · MCP，私有）</summary>
+
+单二进制内嵌前端的量化研究工作台：Agent 把研究任务拆成意图逐个执行，人只在审批与复查处介入。
+
+- planner / worker 分层编排，MCP 首次调用才拨号并在运行内复用
+- 提交前经判定门、平台质检、表达式预检与命令拦截四道护栏，三态落库避免重复消耗配额
+- 5,174 条真实快照离线重放：判定差异 0、写请求 0；冷 / 热启动 P95 分别降低 16.28% / 42.81%
+
+[主页有架构图](https://www.193853.xyz/projects)
+
+</details>
+
+更多仓库：[知拾 Zhishi](https://github.com/Aplicitywin/zhishi) · [MathAnim Desktop](https://github.com/Aplicitywin/mathanim-desktop) · [AgentFlow](https://github.com/Aplicitywin/AgentFlow) · [PytestOps](https://github.com/Aplicitywin/PytestOps) · [DispatchSim](https://github.com/Aplicitywin/DispatchSim)
+
+## 开源贡献
+
+<p>
+  <a href="https://github.com/search?q=is%3Apr+author%3AAplicitywin+is%3Amerged+-user%3AAplicitywin+-repo%3Afirstcontributions%2Ffirst-contributions&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3AAplicitywin%20is%3Amerged%20-user%3AAplicitywin%20-repo%3Afirstcontributions%2Ffirst-contributions&label=merged%20PRs&style=flat-square&color=B23A24" alt="Merged PRs"></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AAplicitywin+is%3Aopen+-user%3AAplicitywin&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3AAplicitywin%20is%3Aopen%20-user%3AAplicitywin&label=in%20review&style=flat-square&color=2F7D5B" alt="In review"></a>
+</p>
+
+| 项目 | 改动 | 状态 |
+|---|---|---|
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | [#2567](https://github.com/HKUDS/DeepTutor/pull/2567) 过滤空文本片段，不再把 `None` 当成答案输出 | ![merged](https://img.shields.io/github/pulls/detail/state/HKUDS/DeepTutor/2567?style=flat-square&label=) |
+| | [#2562](https://github.com/HKUDS/DeepTutor/pull/2562) 流式回复提到 `<think>` 时不再丢失最终答案 | ![merged](https://img.shields.io/github/pulls/detail/state/HKUDS/DeepTutor/2562?style=flat-square&label=) |
+| [raylee-ai/lancer](https://github.com/raylee-ai/lancer) | [#12](https://github.com/raylee-ai/lancer/pull/12) 桌面端界面文案本地化与平台专属标签 | ![merged](https://img.shields.io/github/pulls/detail/state/raylee-ai/lancer/12?style=flat-square&label=) |
+| | [#13](https://github.com/raylee-ai/lancer/pull/13) 补齐 Windows 应用菜单并记忆窗口边界 | ![merged](https://img.shields.io/github/pulls/detail/state/raylee-ai/lancer/13?style=flat-square&label=) |
+| | [#10](https://github.com/raylee-ai/lancer/pull/10) 停止运行时清空已排队消息 | ![merged](https://img.shields.io/github/pulls/detail/state/raylee-ai/lancer/10?style=flat-square&label=) |
+| | [#11](https://github.com/raylee-ai/lancer/pull/11) 跨页面保留尚未发送的新话题草稿 | ![merged](https://img.shields.io/github/pulls/detail/state/raylee-ai/lancer/11?style=flat-square&label=) |
+| [dickpy/dsh-imagegen](https://github.com/dickpy/dsh-imagegen) | [#125](https://github.com/dickpy/dsh-imagegen/pull/125) 限制生图历史内存占用与参考图名称膨胀 | ![merged](https://img.shields.io/github/pulls/detail/state/dickpy/dsh-imagegen/125?style=flat-square&label=) |
+| | [#100](https://github.com/dickpy/dsh-imagegen/pull/100) 加固重试、收藏存储与短批次结果上报 | ![merged](https://img.shields.io/github/pulls/detail/state/dickpy/dsh-imagegen/100?style=flat-square&label=) |
+| [shenminglinyi/PlotPilot](https://github.com/shenminglinyi/PlotPilot) | [#134](https://github.com/shenminglinyi/PlotPilot/pull/134) 用 logger 替换调试输出，并清理裸异常捕获 | ![merged](https://img.shields.io/github/pulls/detail/state/shenminglinyi/PlotPilot/134?style=flat-square&label=) |
+| [stablyai/orca](https://github.com/stablyai/orca) | [#60786](https://github.com/stablyai/orca/pull/60786) 添加项目失败时给出明确提示 | ![open](https://img.shields.io/github/pulls/detail/state/stablyai/orca/60786?style=flat-square&label=) |
+| [AlphaQuantKit/WebMeetRecorder](https://github.com/AlphaQuantKit/WebMeetRecorder) | [#1](https://github.com/AlphaQuantKit/WebMeetRecorder/pull/1) 补齐 `libatomic1` 依赖，修复已登录 PWA 加入表单不提交 | ![open](https://img.shields.io/github/pulls/detail/state/AlphaQuantKit/WebMeetRecorder/1?style=flat-square&label=) |
+
+## GitHub 数据
 
 <p align="center">
-  <img src="assets/stats-light.svg#gh-light-mode-only" width="410" alt="GitHub Stats">
-  <img src="assets/stats-dark.svg#gh-dark-mode-only" width="410" alt="GitHub Stats">
-  <img src="assets/langs-light.svg#gh-light-mode-only" width="410" alt="Top Languages">
-  <img src="assets/langs-dark.svg#gh-dark-mode-only" width="410" alt="Top Languages">
+  <img src="https://github-stats-extended.vercel.app/api?username=Aplicitywin&show_icons=true&hide_rank=true&hide_border=true&bg_color=FEFCF7&title_color=B23A24&text_color=3B3531&icon_color=B23A24#gh-light-mode-only" alt="GitHub stats" width="450">
+  <img src="https://github-stats-extended.vercel.app/api?username=Aplicitywin&show_icons=true&hide_rank=true&hide_border=true&bg_color=1E1A16&title_color=D58A5B&text_color=EAE2D6&icon_color=D58A5B#gh-dark-mode-only" alt="GitHub stats" width="450">
 </p>
 
 <p align="center">
-  <img src="assets/activity-light.svg#gh-light-mode-only" width="832" alt="Contribution Activity">
-  <img src="assets/activity-dark.svg#gh-dark-mode-only" width="832" alt="Contribution Activity">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aplicitywin&layout=compact&hide_border=true&bg_color=FEFCF7&title_color=B23A24&text_color=3B3531&langs_count=6#gh-light-mode-only" alt="Top languages" width="360">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aplicitywin&layout=compact&hide_border=true&bg_color=1E1A16&title_color=D58A5B&text_color=EAE2D6&langs_count=6#gh-dark-mode-only" alt="Top languages" width="360">
 </p>
 
----
+<sub>数据卡片由外部服务提供，统计范围仅公开仓库，偶尔可能不可用。</sub>
 
-<h2 align="center">开源贡献 · Open Source Contributions</h2>
-
-<p align="center">
-  <a href="https://github.com/search?q=is%3Apr+author%3AAplicitywin+is%3Amerged+-user%3AAplicitywin+-repo%3Afirstcontributions%2Ffirst-contributions&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3AAplicitywin%20is%3Amerged%20-user%3AAplicitywin%20-repo%3Afirstcontributions%2Ffirst-contributions&label=merged%20PRs&style=for-the-badge&color=B23A24" alt="Merged PRs"></a>
-  <a href="https://github.com/search?q=is%3Apr+author%3AAplicitywin+is%3Aopen+-user%3AAplicitywin&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3AAplicitywin%20is%3Aopen%20-user%3AAplicitywin&label=in%20review&style=for-the-badge&color=2F7D5B" alt="In review"></a>
-</p>
-
-<table align="center">
-  <tr>
-    <th>项目</th>
-    <th>改动</th>
-    <th>状态</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/HKUDS/DeepTutor">HKUDS/DeepTutor</a><br/><img src="https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat-square" alt="stars"></td>
-    <td><a href="https://github.com/HKUDS/DeepTutor/pull/2567">#2567</a> 过滤空文本片段，不再把 <code>None</code> 当成答案输出</td>
-    <td><img src="https://img.shields.io/github/pulls/detail/state/HKUDS/DeepTutor/2567?style=flat-square&label=" alt="status"></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td><a href="https://github.com/HKUDS/DeepTutor/pull/2562">#2562</a> 流式回复提到 <code>&lt;think&gt;</code> 时不再丢失最终答案</td>
-    <td><img src="https://img.shields.io/github/pulls/detail/state/HKUDS/DeepTutor/2562?style=flat-square&label=" alt="status"></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/raylee-ai/lancer">raylee-ai/lancer</a><br/><img src="https://img.shields.io/github/stars/raylee-ai/lancer?style=flat-square" alt="stars"></td>
-    <td><a href="https://github.com/raylee-ai/lancer/pull/12">#12</a> 桌面端界面文案本地化与平台专属标签</td>
-    <td><img src="https://img.shields.io/github/pulls/detail/state/raylee-ai/lancer/12?style=flat-square&label=" alt="status"></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td><a href="https://github.com/raylee-ai/lancer/pull/13">#13</a> 补齐 Windows 应用菜单并记忆窗口边界</td>
-    <td><img src="https://img.shields.io/github/pulls/detail/state/raylee-ai/lancer/13?style=flat-square&label=" alt="status"></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td><a href="https://github.com/raylee-ai/lancer/pull/10">#10</a> 停止运行时清空已排队消息</td>
-    <td><img src="https://img.shields.io/github/pulls/detail/state/raylee-ai/lancer/10?style=flat-square&label=" alt="status"></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td><a href="https://github.com/raylee-ai/lancer/pull/11">#11</a> 跨页面保留尚未发送的新话题草稿</td>
-    <td><img src="https://img.shields.io/github/pulls/detail/state/raylee-ai/lancer/11?style=flat-square&label=" alt="status"></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/dickpy/dsh-imagegen">dickpy/dsh-imagegen</a><br/><img src="https://img.shields.io/github/stars/dickpy/dsh-imagegen?style=flat-square" alt="stars"></td>
-    <td><a href="https://github.com/dickpy/dsh-imagegen/pull/125">#125</a> 限制生图历史内存占用与参考图名称膨胀</td>
-    <td><img src="https://img.shields.io/github/pulls/detail/state/dickpy/dsh-imagegen/125?style=flat-square&label=" alt="status"></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td><a href="https://github.com/dickpy/dsh-imagegen/pull/100">#100</a> 加固重试、收藏存储与短批次结果上报</td>
-    <td><img src="https://img.shields.io/github/pulls/detail/state/dickpy/dsh-imagegen/100?style=flat-square&label=" alt="status"></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/shenminglinyi/PlotPilot">shenminglinyi/PlotPilot</a><br/><img src="https://img.shields.io/github/stars/shenminglinyi/PlotPilot?style=flat-square" alt="stars"></td>
-    <td><a href="https://github.com/shenminglinyi/PlotPilot/pull/134">#134</a> 用 logger 替换调试输出，并清理裸异常捕获</td>
-    <td><img src="https://img.shields.io/github/pulls/detail/state/shenminglinyi/PlotPilot/134?style=flat-square&label=" alt="status"></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/stablyai/orca">stablyai/orca</a><br/><img src="https://img.shields.io/github/stars/stablyai/orca?style=flat-square" alt="stars"></td>
-    <td><a href="https://github.com/stablyai/orca/pull/60786">#60786</a> 添加项目失败时给出明确提示</td>
-    <td><img src="https://img.shields.io/github/pulls/detail/state/stablyai/orca/60786?style=flat-square&label=" alt="status"></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/AlphaQuantKit/WebMeetRecorder">AlphaQuantKit/WebMeetRecorder</a><br/><img src="https://img.shields.io/github/stars/AlphaQuantKit/WebMeetRecorder?style=flat-square" alt="stars"></td>
-    <td><a href="https://github.com/AlphaQuantKit/WebMeetRecorder/pull/1">#1</a> 补齐 <code>libatomic1</code> 依赖，修复已登录 PWA 加入表单不提交</td>
-    <td><img src="https://img.shields.io/github/pulls/detail/state/AlphaQuantKit/WebMeetRecorder/1?style=flat-square&label=" alt="status"></td>
-  </tr>
-</table>
-
----
-
-<h2 align="center">精选项目 · Selected Projects</h2>
-
-<table align="center">
-  <tr>
-    <th>项目</th>
-    <th>技术栈</th>
-    <th>关键指标</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Aplicitywin/QuantHub"><b>QuantHub</b></a><br/><img src="https://img.shields.io/github/stars/Aplicitywin/QuantHub?style=flat-square" alt="stars"></td>
-    <td>Python · FastAPI · SQLAlchemy</td>
-    <td>AST 白名单因子 DSL · Purged Walk-Forward · 不可变实验账本</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Aplicitywin/DispatchFlow"><b>DispatchFlow</b></a><br/><img src="https://img.shields.io/github/stars/Aplicitywin/DispatchFlow?style=flat-square" alt="stars"></td>
-    <td>Java 21 · Spring Boot 3.3 · Vue 3</td>
-    <td>100 台车 / 500 单 / 1000 节点 · P50 13ms / P95 277ms</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Aplicitywin/investment-steward"><b>investment-steward</b></a><br/><img src="https://img.shields.io/github/stars/Aplicitywin/investment-steward?style=flat-square" alt="stars"></td>
-    <td>Python · FastAPI · Electron · React</td>
-    <td>73 项验收 · 确定性定稿闸门 · 前视偏差检测</td>
-  </tr>
-  <tr>
-    <td><a href="https://www.193853.xyz/projects"><b>AlphaDesk</b></a><br/><sub>私有 · 主页有架构图</sub></td>
-    <td>Go · Next.js · PostgreSQL · MCP</td>
-    <td>5,174 条快照重放 · 判定差异 0 · 冷热 P95 −16.28% / −42.81%</td>
-  </tr>
-</table>
-
-<p align="center">
-  <sub>更多仓库：<a href="https://github.com/Aplicitywin/zhishi">知拾 Zhishi</a> · <a href="https://github.com/Aplicitywin/mathanim-desktop">MathAnim Desktop</a> · <a href="https://github.com/Aplicitywin/AgentFlow">AgentFlow</a> · <a href="https://github.com/Aplicitywin/PytestOps">PytestOps</a> · <a href="https://github.com/Aplicitywin/DispatchSim">DispatchSim</a></sub>
-</p>
-
----
-
-<h2 align="center">技术栈 · Languages, Frameworks &amp; Tools</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,python,java,ts,spring,fastapi,postgres,mysql,redis,rabbitmq,docker,linux,git,github,react,nextjs,vue,electron&perline=9" alt="Tech stack">
-</p>
-
-<p align="center">
-  <sub>RAG 检索与证据注入 · Agent 任务编排 · MCP 工具运行时 · Outbox 最终一致 · 幂等与重试 · P50 / P95 可观测</sub>
-</p>
-
----
-
-<h2 align="center">写作 · Writing</h2>
+## 写作
 
 - [提交护栏：四道门、三态落库，与 5,174 条离线重放](https://www.193853.xyz/blogs/submission-guardrails-and-offline-replay)
 - [MCP 工具运行时：懒连接、schema 快照与五分类账本](https://www.193853.xyz/blogs/mcp-lazy-connection-and-schema-snapshot)
 - [回测与过拟合：让策略在样本外活下来](https://www.193853.xyz/blogs/backtest-overfitting-and-validation)
 - [RAG 从理论到交付](https://www.193853.xyz/blogs/rag-from-theory-to-delivery)
 
-<p align="center">
-  <sub>更多见 <a href="https://www.193853.xyz/blogs">技术博客</a> · <a href="https://www.193853.xyz/feed.xml">RSS 订阅</a></sub>
-</p>
+更多见 [技术博客](https://www.193853.xyz/blogs) · [RSS 订阅](https://www.193853.xyz/feed.xml)
 
 ---
 
 <p align="center">
-  <sub>made with ❤️ by <a href="https://github.com/Aplicitywin">aplicity</a> · <a href="https://www.193853.xyz">www.193853.xyz</a></sub>
+  <strong>把系统写到能被审计，把结论写到能被复现</strong><br>
+  <sub>made with ❤️ by Aplicity · <a href="https://www.193853.xyz">www.193853.xyz</a></sub>
 </p>
