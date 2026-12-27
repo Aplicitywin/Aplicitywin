@@ -1,9 +1,5 @@
 # Aplicity
 
-后端开发（AI 方向）· 2026 届 · 杭州
-
-写 Go / Python / Java 服务端，也写 Agent 运行时。判断一个系统是否可信只看三条：结论能复现、失败能归因、改动能回滚。
-
 [个人主页](https://www.193853.xyz) · [博客](https://www.193853.xyz/blogs) · [邮箱](mailto:1634594707@qq.com)
 
 ## 项目
@@ -35,4 +31,9 @@
 
 ## 技术栈
 
-Go · Python · Java · TypeScript · Spring Boot · FastAPI · Next.js · PostgreSQL · MySQL · Redis · Neo4j · RabbitMQ · Docker · Linux
+| 分类 | 技术 |
+|---|---|
+| 语言 | Go · Python · Java · TypeScript |
+| 框架 | Spring Boot · FastAPI · Next.js · Vue 3 · Electron |
+| 数据与中间件 | PostgreSQL · MySQL · Redis · Neo4j · RabbitMQ |
+| 工具 | Docker · Linux · Git · GitHub |
