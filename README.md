@@ -1,6 +1,11 @@
 <h1 align="center">Aplicity</h1>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=B23A24&center=true&vCenter=true&width=540&height=40&lines=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%EF%BC%88AI%20%E6%96%B9%E5%90%91%EF%BC%89%C2%B7%202026%20%E5%B1%8A%20%C2%B7%20%E6%9D%AD%E5%B7%9E;Agent%20%E8%BF%90%E8%A1%8C%E6%97%B6%E4%B8%8E%20MCP%20%E5%B7%A5%E5%85%B7%E9%93%BE;%E5%88%86%E5%B8%83%E5%BC%8F%E6%9C%80%E7%BB%88%E4%B8%80%E8%87%B4%E4%B8%8E%E5%B9%82%E7%AD%89%E8%AE%BE%E8%AE%A1;RAG%20%E6%A3%80%E7%B4%A2%E4%B8%8E%E8%AF%81%E6%8D%AE%E7%BA%A6%E6%9D%9F;%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E7%9A%84%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%AE%9E%E9%AA%8C;%E6%97%A0%E4%BA%BA%E8%BD%A6%E8%B0%83%E5%BA%A6%E4%B8%8E%E5%86%B2%E7%AA%81%E6%B6%88%E8%A7%A3#gh-light-mode-only" alt="后端开发（AI 方向）· 2026 届 · 杭州">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=D58A5B&center=true&vCenter=true&width=540&height=40&lines=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%EF%BC%88AI%20%E6%96%B9%E5%90%91%EF%BC%89%C2%B7%202026%20%E5%B1%8A%20%C2%B7%20%E6%9D%AD%E5%B7%9E;Agent%20%E8%BF%90%E8%A1%8C%E6%97%B6%E4%B8%8E%20MCP%20%E5%B7%A5%E5%85%B7%E9%93%BE;%E5%88%86%E5%B8%83%E5%BC%8F%E6%9C%80%E7%BB%88%E4%B8%80%E8%87%B4%E4%B8%8E%E5%B9%82%E7%AD%89%E8%AE%BE%E8%AE%A1;RAG%20%E6%A3%80%E7%B4%A2%E4%B8%8E%E8%AF%81%E6%8D%AE%E7%BA%A6%E6%9D%9F;%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E7%9A%84%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%AE%9E%E9%AA%8C;%E6%97%A0%E4%BA%BA%E8%BD%A6%E8%B0%83%E5%BA%A6%E4%B8%8E%E5%86%B2%E7%AA%81%E6%B6%88%E8%A7%A3#gh-dark-mode-only" alt="后端开发（AI 方向）· 2026 届 · 杭州">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/温州大学-人工智能-706963?style=flat-square&labelColor=1F1C1A" alt="温州大学 · 人工智能">
   <img src="https://img.shields.io/badge/方向-后端开发（AI%20方向）-B23A24?style=flat-square&labelColor=1F1C1A" alt="后端开发（AI 方向）">
   <img src="https://img.shields.io/badge/2026%20届-杭州-706963?style=flat-square&labelColor=1F1C1A" alt="2026 届 · 杭州">
@@ -14,7 +19,7 @@
 
 ---
 
-## 关于
+## ✦ 关于
 
 温州大学人工智能专业 2026 届，求职后端开发（AI 方向），期望城市杭州。
 
@@ -22,12 +27,13 @@
 
 在温州大学大数据与信息技术研究院实习期间，用 Outbox 把 PostgreSQL 业务库与 Neo4j 图谱库做成最终一致，打通「实体抽取 → 参数化 Cypher → 证据注入 → 受控生成」的 RAG 主链路。独立交付过 AlphaDesk、DispatchFlow、QuantHub、investment-steward 等系统，把失败路径、配额、幂等与回滚当成需求的一部分先写进设计。
 
-## 技术栈
+## 🛠 技术栈
 
 **语言**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,python,java,ts" alt="Go, Python, Java, TypeScript">
+  <img src="https://skillicons.dev/icons?i=go,python,java,ts&theme=light#gh-light-mode-only" alt="Go, Python, Java, TypeScript">
+  <img src="https://skillicons.dev/icons?i=go,python,java,ts&theme=dark#gh-dark-mode-only" alt="Go, Python, Java, TypeScript">
 </p>
 
 `Go` · `Python` · `Java` · `TypeScript`
@@ -35,7 +41,8 @@
 **框架与数据**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,redis,rabbitmq,react,nextjs,vue,electron" alt="Spring, FastAPI, PostgreSQL, MySQL, Redis, RabbitMQ, React, Next.js, Vue, Electron">
+  <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,redis,rabbitmq,react,nextjs,vue,electron&theme=light#gh-light-mode-only" alt="Spring, FastAPI, PostgreSQL, MySQL, Redis, RabbitMQ, React, Next.js, Vue, Electron">
+  <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,redis,rabbitmq,react,nextjs,vue,electron&theme=dark#gh-dark-mode-only" alt="Spring, FastAPI, PostgreSQL, MySQL, Redis, RabbitMQ, React, Next.js, Vue, Electron">
 </p>
 
 `Spring Boot` · `FastAPI` · `Next.js` · `Vue 3` · `Electron` · `PostgreSQL` · `MySQL` · `Redis` · `Neo4j` · `RabbitMQ`
@@ -43,7 +50,8 @@
 **工具**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github" alt="Docker, Linux, Git, GitHub">
+  <img src="https://skillicons.dev/icons?i=docker,linux,git,github&theme=light#gh-light-mode-only" alt="Docker, Linux, Git, GitHub">
+  <img src="https://skillicons.dev/icons?i=docker,linux,git,github&theme=dark#gh-dark-mode-only" alt="Docker, Linux, Git, GitHub">
 </p>
 
 `Docker` · `Linux` · `Git` · `GitHub`
@@ -52,7 +60,7 @@
 
 `RAG 检索与证据注入` · `Agent 任务编排` · `MCP 工具运行时` · `Outbox 最终一致` · `幂等与重试` · `P50 / P95 可观测`
 
-## 精选项目
+## 📂 精选项目
 
 <details>
 <summary><strong>QuantHub · 多市场量化研究平台</strong>（Python · FastAPI · SQLAlchemy）</summary>
@@ -108,7 +116,7 @@
 
 更多仓库：[知拾 Zhishi](https://github.com/Aplicitywin/zhishi) · [MathAnim Desktop](https://github.com/Aplicitywin/mathanim-desktop) · [AgentFlow](https://github.com/Aplicitywin/AgentFlow) · [PytestOps](https://github.com/Aplicitywin/PytestOps) · [DispatchSim](https://github.com/Aplicitywin/DispatchSim)
 
-## 开源贡献
+## 🔀 开源贡献
 
 <p>
   <a href="https://github.com/search?q=is%3Apr+author%3AAplicitywin+is%3Amerged+-user%3AAplicitywin+-repo%3Afirstcontributions%2Ffirst-contributions&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3AAplicitywin%20is%3Amerged%20-user%3AAplicitywin%20-repo%3Afirstcontributions%2Ffirst-contributions&label=merged%20PRs&style=flat-square&color=B23A24" alt="Merged PRs"></a>
@@ -129,21 +137,25 @@
 | [stablyai/orca](https://github.com/stablyai/orca) | [#60786](https://github.com/stablyai/orca/pull/60786) 添加项目失败时给出明确提示 | ![open](https://img.shields.io/github/pulls/detail/state/stablyai/orca/60786?style=flat-square&label=) |
 | [AlphaQuantKit/WebMeetRecorder](https://github.com/AlphaQuantKit/WebMeetRecorder) | [#1](https://github.com/AlphaQuantKit/WebMeetRecorder/pull/1) 补齐 `libatomic1` 依赖，修复已登录 PWA 加入表单不提交 | ![open](https://img.shields.io/github/pulls/detail/state/AlphaQuantKit/WebMeetRecorder/1?style=flat-square&label=) |
 
-## GitHub 数据
+## 📊 GitHub 数据
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Aplicitywin&show_icons=true&hide_rank=true&hide_border=true&bg_color=FEFCF7&title_color=B23A24&text_color=3B3531&icon_color=B23A24#gh-light-mode-only" alt="GitHub stats" width="450">
-  <img src="https://github-stats-extended.vercel.app/api?username=Aplicitywin&show_icons=true&hide_rank=true&hide_border=true&bg_color=1E1A16&title_color=D58A5B&text_color=EAE2D6&icon_color=D58A5B#gh-dark-mode-only" alt="GitHub stats" width="450">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aplicitywin&theme=github#gh-light-mode-only" width="32%" alt="GitHub Stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aplicitywin&theme=github#gh-light-mode-only" width="32%" alt="Top Languages by Repo">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aplicitywin&theme=github#gh-light-mode-only" width="32%" alt="Top Languages by Commit">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aplicitywin&theme=github_dark#gh-dark-mode-only" width="32%" alt="GitHub Stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aplicitywin&theme=github_dark#gh-dark-mode-only" width="32%" alt="Top Languages by Repo">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aplicitywin&theme=github_dark#gh-dark-mode-only" width="32%" alt="Top Languages by Commit">
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aplicitywin&layout=compact&hide_border=true&bg_color=FEFCF7&title_color=B23A24&text_color=3B3531&langs_count=6#gh-light-mode-only" alt="Top languages" width="360">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aplicitywin&layout=compact&hide_border=true&bg_color=1E1A16&title_color=D58A5B&text_color=EAE2D6&langs_count=6#gh-dark-mode-only" alt="Top languages" width="360">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aplicitywin&theme=github#gh-light-mode-only" width="100%" alt="Profile Details">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aplicitywin&theme=github_dark#gh-dark-mode-only" width="100%" alt="Profile Details">
 </p>
 
 <sub>数据卡片由外部服务提供，统计范围仅公开仓库，偶尔可能不可用。</sub>
 
-## 写作
+## ✍️ 写作
 
 - [提交护栏：四道门、三态落库，与 5,174 条离线重放](https://www.193853.xyz/blogs/submission-guardrails-and-offline-replay)
 - [MCP 工具运行时：懒连接、schema 快照与五分类账本](https://www.193853.xyz/blogs/mcp-lazy-connection-and-schema-snapshot)
