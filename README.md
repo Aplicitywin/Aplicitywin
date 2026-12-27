@@ -1,8 +1,10 @@
 <h1 align="center">Aplicity</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=B23A24&center=true&vCenter=true&width=540&height=40&lines=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%EF%BC%88AI%20%E6%96%B9%E5%90%91%EF%BC%89%C2%B7%202026%20%E5%B1%8A%20%C2%B7%20%E6%9D%AD%E5%B7%9E;Agent%20%E8%BF%90%E8%A1%8C%E6%97%B6%E4%B8%8E%20MCP%20%E5%B7%A5%E5%85%B7%E9%93%BE;%E5%88%86%E5%B8%83%E5%BC%8F%E6%9C%80%E7%BB%88%E4%B8%80%E8%87%B4%E4%B8%8E%E5%B9%82%E7%AD%89%E8%AE%BE%E8%AE%A1;RAG%20%E6%A3%80%E7%B4%A2%E4%B8%8E%E8%AF%81%E6%8D%AE%E7%BA%A6%E6%9D%9F;%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E7%9A%84%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%AE%9E%E9%AA%8C;%E6%97%A0%E4%BA%BA%E8%BD%A6%E8%B0%83%E5%BA%A6%E4%B8%8E%E5%86%B2%E7%AA%81%E6%B6%88%E8%A7%A3#gh-light-mode-only" alt="后端开发（AI 方向）· 2026 届 · 杭州">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=D58A5B&center=true&vCenter=true&width=540&height=40&lines=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%EF%BC%88AI%20%E6%96%B9%E5%90%91%EF%BC%89%C2%B7%202026%20%E5%B1%8A%20%C2%B7%20%E6%9D%AD%E5%B7%9E;Agent%20%E8%BF%90%E8%A1%8C%E6%97%B6%E4%B8%8E%20MCP%20%E5%B7%A5%E5%85%B7%E9%93%BE;%E5%88%86%E5%B8%83%E5%BC%8F%E6%9C%80%E7%BB%88%E4%B8%80%E8%87%B4%E4%B8%8E%E5%B9%82%E7%AD%89%E8%AE%BE%E8%AE%A1;RAG%20%E6%A3%80%E7%B4%A2%E4%B8%8E%E8%AF%81%E6%8D%AE%E7%BA%A6%E6%9D%9F;%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E7%9A%84%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%AE%9E%E9%AA%8C;%E6%97%A0%E4%BA%BA%E8%BD%A6%E8%B0%83%E5%BA%A6%E4%B8%8E%E5%86%B2%E7%AA%81%E6%B6%88%E8%A7%A3#gh-dark-mode-only" alt="后端开发（AI 方向）· 2026 届 · 杭州">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=16&amp;duration=2600&amp;pause=900&amp;color=D58A5B&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=40&amp;lines=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%EF%BC%88AI%20%E6%96%B9%E5%90%91%EF%BC%89%C2%B7%202026%20%E5%B1%8A%20%C2%B7%20%E6%9D%AD%E5%B7%9E;Agent%20%E8%BF%90%E8%A1%8C%E6%97%B6%E4%B8%8E%20MCP%20%E5%B7%A5%E5%85%B7%E9%93%BE;%E5%88%86%E5%B8%83%E5%BC%8F%E6%9C%80%E7%BB%88%E4%B8%80%E8%87%B4%E4%B8%8E%E5%B9%82%E7%AD%89%E8%AE%BE%E8%AE%A1;RAG%20%E6%A3%80%E7%B4%A2%E4%B8%8E%E8%AF%81%E6%8D%AE%E7%BA%A6%E6%9D%9F;%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E7%9A%84%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%AE%9E%E9%AA%8C;%E6%97%A0%E4%BA%BA%E8%BD%A6%E8%B0%83%E5%BA%A6%E4%B8%8E%E5%86%B2%E7%AA%81%E6%B6%88%E8%A7%A3">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=16&amp;duration=2600&amp;pause=900&amp;color=B23A24&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=40&amp;lines=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%EF%BC%88AI%20%E6%96%B9%E5%90%91%EF%BC%89%C2%B7%202026%20%E5%B1%8A%20%C2%B7%20%E6%9D%AD%E5%B7%9E;Agent%20%E8%BF%90%E8%A1%8C%E6%97%B6%E4%B8%8E%20MCP%20%E5%B7%A5%E5%85%B7%E9%93%BE;%E5%88%86%E5%B8%83%E5%BC%8F%E6%9C%80%E7%BB%88%E4%B8%80%E8%87%B4%E4%B8%8E%E5%B9%82%E7%AD%89%E8%AE%BE%E8%AE%A1;RAG%20%E6%A3%80%E7%B4%A2%E4%B8%8E%E8%AF%81%E6%8D%AE%E7%BA%A6%E6%9D%9F;%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E7%9A%84%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%AE%9E%E9%AA%8C;%E6%97%A0%E4%BA%BA%E8%BD%A6%E8%B0%83%E5%BA%A6%E4%B8%8E%E5%86%B2%E7%AA%81%E6%B6%88%E8%A7%A3" alt="后端开发（AI 方向）· 2026 届 · 杭州">
+  </picture>
 </p>
 
 <p align="center">
@@ -32,8 +34,10 @@
 **语言**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,python,java,ts&theme=light#gh-light-mode-only" alt="Go, Python, Java, TypeScript">
-  <img src="https://skillicons.dev/icons?i=go,python,java,ts&theme=dark#gh-dark-mode-only" alt="Go, Python, Java, TypeScript">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,python,java,ts&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=go,python,java,ts&amp;theme=light" alt="Go, Python, Java, TypeScript">
+  </picture>
 </p>
 
 `Go` · `Python` · `Java` · `TypeScript`
@@ -41,8 +45,10 @@
 **框架与数据**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,redis,rabbitmq,react,nextjs,vue,electron&theme=light#gh-light-mode-only" alt="Spring, FastAPI, PostgreSQL, MySQL, Redis, RabbitMQ, React, Next.js, Vue, Electron">
-  <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,redis,rabbitmq,react,nextjs,vue,electron&theme=dark#gh-dark-mode-only" alt="Spring, FastAPI, PostgreSQL, MySQL, Redis, RabbitMQ, React, Next.js, Vue, Electron">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,redis,rabbitmq,react,nextjs,vue,electron&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,redis,rabbitmq,react,nextjs,vue,electron&amp;theme=light" alt="Spring, FastAPI, PostgreSQL, MySQL, Redis, RabbitMQ, React, Next.js, Vue, Electron">
+  </picture>
 </p>
 
 `Spring Boot` · `FastAPI` · `Next.js` · `Vue 3` · `Electron` · `PostgreSQL` · `MySQL` · `Redis` · `Neo4j` · `RabbitMQ`
@@ -50,8 +56,10 @@
 **工具**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github&theme=light#gh-light-mode-only" alt="Docker, Linux, Git, GitHub">
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github&theme=dark#gh-dark-mode-only" alt="Docker, Linux, Git, GitHub">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,linux,git,github&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=docker,linux,git,github&amp;theme=light" alt="Docker, Linux, Git, GitHub">
+  </picture>
 </p>
 
 `Docker` · `Linux` · `Git` · `GitHub`
@@ -140,17 +148,25 @@
 ## 📊 GitHub 数据
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aplicitywin&theme=github#gh-light-mode-only" width="32%" alt="GitHub Stats">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aplicitywin&theme=github#gh-light-mode-only" width="32%" alt="Top Languages by Repo">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aplicitywin&theme=github#gh-light-mode-only" width="32%" alt="Top Languages by Commit">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aplicitywin&theme=github_dark#gh-dark-mode-only" width="32%" alt="GitHub Stats">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aplicitywin&theme=github_dark#gh-dark-mode-only" width="32%" alt="Top Languages by Repo">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aplicitywin&theme=github_dark#gh-dark-mode-only" width="32%" alt="Top Languages by Commit">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aplicitywin&amp;theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aplicitywin&amp;theme=github" width="32%" alt="GitHub Stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aplicitywin&amp;theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aplicitywin&amp;theme=github" width="32%" alt="Top Languages by Repo">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aplicitywin&amp;theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aplicitywin&amp;theme=github" width="32%" alt="Top Languages by Commit">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aplicitywin&theme=github#gh-light-mode-only" width="100%" alt="Profile Details">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aplicitywin&theme=github_dark#gh-dark-mode-only" width="100%" alt="Profile Details">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aplicitywin&amp;theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aplicitywin&amp;theme=github" width="100%" alt="Profile Details">
+  </picture>
 </p>
 
 <sub>数据卡片由外部服务提供，统计范围仅公开仓库，偶尔可能不可用。</sub>
