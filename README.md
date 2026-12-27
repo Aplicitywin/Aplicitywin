@@ -25,22 +25,15 @@
 <h2 align="center">GitHub 数据 · Stats</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img src="assets/stats-light.svg" width="440" alt="GitHub Stats">
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg">
-    <img src="assets/langs-light.svg" width="440" alt="Top Languages">
-  </picture>
+  <img src="assets/stats-light.svg#gh-light-mode-only" width="410" alt="GitHub Stats">
+  <img src="assets/stats-dark.svg#gh-dark-mode-only" width="410" alt="GitHub Stats">
+  <img src="assets/langs-light.svg#gh-light-mode-only" width="410" alt="Top Languages">
+  <img src="assets/langs-dark.svg#gh-dark-mode-only" width="410" alt="Top Languages">
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-    <img src="assets/activity-light.svg" width="880" alt="Contribution Activity">
-  </picture>
+  <img src="assets/activity-light.svg#gh-light-mode-only" width="832" alt="Contribution Activity">
+  <img src="assets/activity-dark.svg#gh-dark-mode-only" width="832" alt="Contribution Activity">
 </p>
 
 ---

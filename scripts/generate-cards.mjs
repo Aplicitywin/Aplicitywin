@@ -249,7 +249,7 @@ function kicker(xLeft, xRight, y, label, t, right) {
 /* ------------------------------------------------------------------ */
 
 function statsCard(t, d) {
-  const W = 440
+  const W = 410
   const H = 246
   const x0 = 24
   const x1 = W - 24
@@ -262,7 +262,7 @@ function statsCard(t, d) {
   const metrics = [
     { label: 'STARS', value: fmt(d.totalStars) },
     { label: 'COMMITS · 1Y', value: fmt(d.commits) },
-    { label: 'PULL REQUESTS · 1Y', value: fmt(d.pullRequests) },
+    { label: 'PRS · 1Y', value: fmt(d.pullRequests) },
     { label: 'REPOS CONTRIBUTED', value: fmt(d.reposContributed) },
     { label: 'UPSTREAM MERGED', value: fmt(d.upstreamMerged) },
     { label: 'PUBLIC REPOS', value: fmt(d.publicRepos) },
@@ -274,9 +274,9 @@ function statsCard(t, d) {
 
   // Hero：近一年贡献总数
   out += `<text x="${x0}" y="92" font-family="${FONT.serif}" font-size="46" font-weight="600" fill="${t.fg}">${esc(hero)}</text>`
-  out += `<text x="${x0 + heroW + 14}" y="72" font-family="${FONT.mono}" font-size="9" letter-spacing="1.6" fill="${t.faint}">CONTRIBUTIONS</text>`
+  out += `<text x="${x0 + heroW + 14}" y="72" font-family="${FONT.mono}" font-size="9" letter-spacing="1.6" fill="${t.faint}">CONTRIBUTIONS · 1Y</text>`
   out += `<text x="${x0 + heroW + 14}" y="90" font-family="${FONT.sans}" font-size="13" fill="${t.body}">次贡献 · 近一年</text>`
-  out += `<text x="${x0 + heroW + 14}" y="107" font-family="${FONT.mono}" font-size="9" letter-spacing="0.4" fill="${t.muted}">${esc(d.reposContributed)} 个仓库 · ${esc(fmt(d.commits))} 次提交 · ${esc(fmt(d.pullRequests))} 个 PR</text>`
+  out += `<text x="${x0 + heroW + 14}" y="107" font-family="${FONT.mono}" font-size="8.6" letter-spacing="0.2" fill="${t.muted}">${esc(d.reposContributed)} 个仓库 · ${esc(fmt(d.commits))} 次提交 · ${esc(fmt(d.pullRequests))} 个 PR</text>`
 
   out += `<line x1="${x0}" y1="124" x2="${x1}" y2="124" stroke="${t.cardEdge}" stroke-width="1"/>`
 
@@ -295,7 +295,7 @@ function statsCard(t, d) {
 /* ------------------------------------------------------------------ */
 
 function langsCard(t, d) {
-  const W = 440
+  const W = 410
   const H = 246
   const x0 = 24
   const x1 = W - 24
@@ -342,10 +342,10 @@ function langsCard(t, d) {
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
 function activityCard(t, d) {
-  const W = 880
+  const W = 832
   const H = 246
   const x0 = 24
-  const chartRight = 648
+  const chartRight = 616
   const baseY = 198
   const topY = 70
   const maxH = baseY - topY
@@ -391,8 +391,8 @@ function activityCard(t, d) {
   out += `<line x1="${x0}" y1="${baseY + 1}" x2="${chartRight}" y2="${baseY + 1}" stroke="${t.cardEdge}" stroke-width="1"/>`
 
   // 右侧：连续贡献摘要
-  const sx = 676
-  out += `<line x1="${sx - 16}" y1="62" x2="${sx - 16}" y2="${H - 24}" stroke="${t.cardEdge}" stroke-width="1"/>`
+  const sx = 650
+  out += `<line x1="${sx - 14}" y1="62" x2="${sx - 14}" y2="${H - 24}" stroke="${t.cardEdge}" stroke-width="1"/>`
 
   const blocks = [
     { label: '当前连续', value: d.currentStreak, unit: '天' },
