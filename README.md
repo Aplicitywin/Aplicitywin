@@ -1,6 +1,12 @@
 # Aplicity
 
-[个人主页](https://www.193853.xyz) · [博客](https://www.193853.xyz/blogs) · [邮箱](mailto:1634594707@qq.com)
+## About
+
+Hey, I'm Aplicity — a backend engineer (AI) in Hangzhou, class of 2026.
+
+I write Go, Python and Java, and build Agent runtimes.
+
+[Website](https://www.193853.xyz) · [Blog](https://www.193853.xyz/blogs) · [Email](mailto:1634594707@qq.com)
 
 ## 项目
 
