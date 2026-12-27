@@ -21,7 +21,7 @@
 
 ---
 
-## ✦ 关于
+<h2 align="center">✦ 关于</h2>
 
 温州大学人工智能专业 2026 届，求职后端开发（AI 方向），期望城市杭州。
 
@@ -29,7 +29,7 @@
 
 在温州大学大数据与信息技术研究院实习期间，用 Outbox 把 PostgreSQL 业务库与 Neo4j 图谱库做成最终一致，打通「实体抽取 → 参数化 Cypher → 证据注入 → 受控生成」的 RAG 主链路。独立交付过 AlphaDesk、DispatchFlow、QuantHub、investment-steward 等系统，把失败路径、配额、幂等与回滚当成需求的一部分先写进设计。
 
-## 🛠 技术栈
+<h2 align="center">🛠 技术栈</h2>
 
 **语言**
 
@@ -68,7 +68,7 @@
 
 `RAG 检索与证据注入` · `Agent 任务编排` · `MCP 工具运行时` · `Outbox 最终一致` · `幂等与重试` · `P50 / P95 可观测`
 
-## 📂 精选项目
+<h2 align="center">📂 精选项目</h2>
 
 <details>
 <summary><strong>QuantHub · 多市场量化研究平台</strong>（Python · FastAPI · SQLAlchemy）</summary>
@@ -124,7 +124,7 @@
 
 更多仓库：[知拾 Zhishi](https://github.com/Aplicitywin/zhishi) · [MathAnim Desktop](https://github.com/Aplicitywin/mathanim-desktop) · [AgentFlow](https://github.com/Aplicitywin/AgentFlow) · [PytestOps](https://github.com/Aplicitywin/PytestOps) · [DispatchSim](https://github.com/Aplicitywin/DispatchSim)
 
-## 🔀 开源贡献
+<h2 align="center">🔀 开源贡献</h2>
 
 <p>
   <a href="https://github.com/search?q=is%3Apr+author%3AAplicitywin+is%3Amerged+-user%3AAplicitywin+-repo%3Afirstcontributions%2Ffirst-contributions&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3AAplicitywin%20is%3Amerged%20-user%3AAplicitywin%20-repo%3Afirstcontributions%2Ffirst-contributions&label=merged%20PRs&style=flat-square&color=B23A24" alt="Merged PRs"></a>
@@ -145,33 +145,26 @@
 | [stablyai/orca](https://github.com/stablyai/orca) | [#60786](https://github.com/stablyai/orca/pull/60786) 添加项目失败时给出明确提示 | ![open](https://img.shields.io/github/pulls/detail/state/stablyai/orca/60786?style=flat-square&label=) |
 | [AlphaQuantKit/WebMeetRecorder](https://github.com/AlphaQuantKit/WebMeetRecorder) | [#1](https://github.com/AlphaQuantKit/WebMeetRecorder/pull/1) 补齐 `libatomic1` 依赖，修复已登录 PWA 加入表单不提交 | ![open](https://img.shields.io/github/pulls/detail/state/AlphaQuantKit/WebMeetRecorder/1?style=flat-square&label=) |
 
-## 📊 GitHub 数据
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aplicitywin&amp;theme=github_dark">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aplicitywin&amp;theme=github" width="32%" alt="GitHub Stats">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aplicitywin&amp;theme=github_dark">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aplicitywin&amp;theme=github" width="32%" alt="Top Languages by Repo">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aplicitywin&amp;theme=github_dark">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aplicitywin&amp;theme=github" width="32%" alt="Top Languages by Commit">
-  </picture>
-</p>
+<h2 align="center">📊 贡献与数据</h2>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aplicitywin&amp;theme=github_dark">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aplicitywin&amp;theme=github" width="100%" alt="Profile Details">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aplicitywin&amp;theme=github" width="100%" alt="GitHub 贡献与数据">
   </picture>
 </p>
 
 <sub>数据卡片由外部服务提供，统计范围仅公开仓库，偶尔可能不可用。</sub>
 
-## ✍️ 写作
+<h2 align="center">⌘ 信条</h2>
+
+<p align="center">
+  <em>“把系统写到能被审计，把结论写到能被复现。”</em>
+  <br>
+  <sub>— Aplicity</sub>
+</p>
+
+<h2 align="center">✍️ 写作</h2>
 
 - [提交护栏：四道门、三态落库，与 5,174 条离线重放](https://www.193853.xyz/blogs/submission-guardrails-and-offline-replay)
 - [MCP 工具运行时：懒连接、schema 快照与五分类账本](https://www.193853.xyz/blogs/mcp-lazy-connection-and-schema-snapshot)
@@ -183,6 +176,5 @@
 ---
 
 <p align="center">
-  <strong>把系统写到能被审计，把结论写到能被复现</strong><br>
   <sub>made with ❤️ by Aplicity · <a href="https://www.193853.xyz">www.193853.xyz</a></sub>
 </p>
