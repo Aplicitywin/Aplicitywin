@@ -35,7 +35,7 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,python,java,ts&amp;theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cpython%2Cjava%2Cts&amp;theme=dark">
     <img src="https://skillicons.dev/icons?i=go,python,java,ts&amp;theme=light" alt="Go, Python, Java, TypeScript">
   </picture>
 </p>
@@ -46,7 +46,7 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,redis,rabbitmq,react,nextjs,vue,electron&amp;theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring%2Cfastapi%2Cpostgres%2Cmysql%2Credis%2Crabbitmq%2Creact%2Cnextjs%2Cvue%2Celectron&amp;theme=dark">
     <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,redis,rabbitmq,react,nextjs,vue,electron&amp;theme=light" alt="Spring, FastAPI, PostgreSQL, MySQL, Redis, RabbitMQ, React, Next.js, Vue, Electron">
   </picture>
 </p>
@@ -57,7 +57,7 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,linux,git,github&amp;theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Clinux%2Cgit%2Cgithub&amp;theme=dark">
     <img src="https://skillicons.dev/icons?i=docker,linux,git,github&amp;theme=light" alt="Docker, Linux, Git, GitHub">
   </picture>
 </p>
